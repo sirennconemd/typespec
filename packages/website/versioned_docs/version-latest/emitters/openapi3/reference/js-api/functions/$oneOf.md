@@ -4,7 +4,7 @@ title: "[F] $oneOf"
 
 ---
 ```ts
-$oneOf(context, target): void
+function $oneOf(context, target): void
 ```
 
 ## Parameters
