@@ -1,0 +1,27 @@
+import "@typespec/http";
+import "@typespec/openapi";
+import "@typespec/openapi3";
+
+using Http;
+using OpenAPI;
+
+@service(#{ title: "(title)" })
+@info(#{ version: "0.0.0" })
+@tagMetadata(
+  "extensive",
+  #{
+    description: "An extensive operation",
+    summary: "A summary of the extensive tag",
+    kind: "OperationGroup",
+  }
+)
+namespace title;
+
+model Pet {
+  name: string;
+}
+
+@tag("extensive")
+@route("/")
+@get
+op extensive(): Pet;
